@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prashant Bank</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #004080;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #0066cc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        h2 {
+            color: #004080;
+        }
+
+        .services {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        form {
+            background-color: white;
+            padding: 20px;
+            width: 300px;
+            border-radius: 10px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        input[type="submit"] {
+            background-color: #004080;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #00264d;
+        }
+
+        footer {
+            background-color: #004080;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>🏦 PRASHANT BANK</h1>
+        <p>Your Trusted Banking Partner</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <section>
+        <h2>About Us</h2>
+        <p>
+            Welcome to Prashant Bank. We provide safe and secure banking services.
+            Our bank offers savings account, current account, loans and online banking facilities.
+        </p>
+    </section>
+
+    <section class="services">
+        <h2>Our Services</h2>
+        <ul>
+            <li>Savings Account</li>
+            <li>Current Account</li>
+            <li>Fixed Deposit</li>
+            <li>Loan Facility</li>
+            <li>Internet Banking</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Open Account Form</h2>
+
+        <form>
+            <label>Full Name:</label>
+            <input type="text" name="fullname">
+
+            <label>Email:</label>
+            <input type="email" name="email">
+
+            <label>Mobile Number:</label>
+            <input type="text" name="mobile">
+
+            <label>Account Type:</label>
+            <select>
+                <option>Savings</option>
+                <option>Current</option>
+            </select>
+
+            <br><br>
+            <input type="submit" value="Submit">
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Prashant Bank | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
